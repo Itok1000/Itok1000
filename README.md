@@ -2,7 +2,7 @@
 I started Github in July 2024!
 I look forward to working with you.
 ## My portfolio(公開中/イメージ画像をクリックするとサイトに飛びます)
-[![ジョージア料理診断アプリ ガマルジョバ](https://github.com/user-attachments/assets/286864db-b868-496f-a1ed-55805c6b6295)](https://gamarjoba.fly.dev/)
+[![ジョージア料理診断アプリ ガマルジョバ](https://github.com/user-attachments/assets/286864db-b868-496f-a1ed-55805c6b6295)](https://obliged-koala-itok1000-a2f02880.koyeb.app/)
 [ readme(クリックするとポートフォリオの詳細情報に遷移します) ](https://github.com/Itok1000/master)
 
 ## Out-of-Service My Portfolio(公開終了)
