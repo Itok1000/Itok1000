@@ -5,7 +5,7 @@ I look forward to working with you.
 [![ジョージア料理診断アプリ ガマルジョバ](https://github.com/user-attachments/assets/286864db-b868-496f-a1ed-55805c6b6295)](https://obliged-koala-itok1000-a2f02880.koyeb.app/)
 [readme(クリックするとポートフォリオの詳細情報に遷移します) ](https://github.com/Itok1000/master)
 
-[![Youは就NANI?](https://github.com/user-attachments/assets/286864db-b868-496f-a1ed-55805c6b6295)](https://shuunani.onrender.com/)
+[!![Youは就NANI?](app/assets/images/ogp.png)(https://shuunani.onrender.com/)]
 [readme(クリックするとポートフォリオの詳細情報に遷移します) ](https://github.com/Itok1000/shuunani)
 
 ## Out-of-Service My Portfolio(公開終了)
